@@ -1,0 +1,49 @@
+# CHANGELOG
+
+> Package changelog.
+
+<section class="release" id="unreleased">
+
+## Unreleased (2026-09-28)
+
+<section class="features">
+
+### Features
+
+-   [`e0ab571`](https://github.com/stdlib-js/stdlib/commit/e0ab571bce7bbe55b1ab45f4658e70a5f359bd3a) - add `blas/ext/first-index-less-than` [(#14622)](https://github.com/stdlib-js/stdlib/pull/14622)
+
+</section>
+
+<!-- /.features -->
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`e0ab571`](https://github.com/stdlib-js/stdlib/commit/e0ab571bce7bbe55b1ab45f4658e70a5f359bd3a) - **feat:** add `blas/ext/first-index-less-than` [(#14622)](https://github.com/stdlib-js/stdlib/pull/14622) _(by Muhammad Haris, Athan Reines)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 2 people contributed to this release. Thank you to the following contributors:
+
+-   Athan Reines
+-   Muhammad Haris
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
