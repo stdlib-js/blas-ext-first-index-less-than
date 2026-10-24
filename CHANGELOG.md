@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-09-30)
+## Unreleased (2026-10-24)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`9392cf4`](https://github.com/stdlib-js/stdlib/commit/9392cf4e4484d3c255728efc27899fb45a4f345c) - **docs:** fix example _(by Athan Reines)_
 -   [`d374b24`](https://github.com/stdlib-js/stdlib/commit/d374b2425a483574656798bd734aa7f9c50dacc4) - **test:** update assertions _(by Athan Reines)_
 -   [`e0ab571`](https://github.com/stdlib-js/stdlib/commit/e0ab571bce7bbe55b1ab45f4658e70a5f359bd3a) - **feat:** add `blas/ext/first-index-less-than` [(#14622)](https://github.com/stdlib-js/stdlib/pull/14622) _(by Muhammad Haris, Athan Reines)_
 
